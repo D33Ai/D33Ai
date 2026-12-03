@@ -1,6 +1,7 @@
 # Kellar A. Moore | Applied AI Research
+University of California, Los Angeles; BA Economics
 
-I’m the founder of D33 AI. I build AI tools with clients and study how to check the answers those tools give us. These public projects include the papers, experiments, and data behind the findings.
+I build AI tools with clients that create real ROI and differentiations. I build high fidelity 3d simulations to train world models on, study artificial surfing waves with 3D CFD tool. I study deep neural networks, transformers and ReLU. I research hybrid quantum and classical computing and algorithms and how they will affect multiple industries, technically and economically. I also work methods to check the answers these tools give us. These public projects include the papers, experiments, and data behind the findings. I welcome feedback, collaboration, or inquires.
 
 ## [Triangulating a Neural Forecast](https://github.com/D33Ai/Triangulating-a-Neural-Forecast)
 
