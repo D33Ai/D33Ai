@@ -3,6 +3,16 @@ University of California, Los Angeles; BA Economics
 
 I build AI tools with clients that create real ROI and differentiations. I build high fidelity 3d simulations to train world models on, study artificial surfing waves with 3D CFD tool. I study deep neural networks, transformers and ReLU. I research hybrid quantum and classical computing and algorithms and how they will affect multiple industries, technically and economically. I also work methods to check the answers these tools give us. These public projects include the papers, experiments, and data behind the findings. I welcome feedback, collaboration, or inquires.
 
+## [Earnings Lens | Enterprise Equity Research](https://github.com/D33Ai/earnings-lens)
+
+I built an end-to-end equity research platform that combines earnings-call transcription, evidence-linked AI analysis, fundamental evaluation, and deterministic stock valuation. Bounded analyst and reviewer agents interpret the call; a versioned fixed-point financial engine calculates DCF values, scenarios, and sensitivity from explicit inputs.
+
+The enterprise architecture implements **workspace isolation and role-based access, independent research approval, immutable snapshots with audit records, and durable AI execution with idempotency and result recovery**. An author cannot approve their own research, and approval is tied to the exact saved content. AI interpretations cannot silently change valuation assumptions.
+
+**117 automated tests** exercise financial calculations, tenant isolation, approval conflicts, provider failures, duplicate requests, and architectural boundaries. The repository includes a complete synthetic company example, historical SEC-backed NVIDIA fundamentals, threat modeling, operational guidance, and automated build/security workflows. Live provider integrations require server-side configuration.
+
+[Source and demo](https://github.com/D33Ai/earnings-lens) · [Architecture](https://github.com/D33Ai/earnings-lens/blob/main/docs/ARCHITECTURE.md) · [Methodology](https://github.com/D33Ai/earnings-lens/blob/main/docs/METHODOLOGY.md) · [Validation](https://github.com/D33Ai/earnings-lens/blob/main/docs/VALIDATION.md)
+
 ## [Triangulating a Neural Forecast](https://github.com/D33Ai/Triangulating-a-Neural-Forecast)
 
 **Rerouting sensor inputs reduced mean squared forecast error by 78.2% when the sensors exchanged reliable axes.** In a simulated puck-tracking task, we gave two methods the same three observations and the same frozen neural networks. Across 6,144 episodes with sustained reversal, rerouting the inputs scored 0.1543 cells² versus 0.7066 for reweighting the predictions. When the wiring changed independently on each episode, carrying recent observations forward made routing less accurate.
