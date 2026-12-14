@@ -3,6 +3,12 @@ University of California, Los Angeles; BA Economics
 
 I build AI tools with clients that create real ROI and differentiations. I build high fidelity 3d simulations to train world models on, study artificial surfing waves with 3D CFD tool. I study deep neural networks, transformers and ReLU. I research hybrid quantum and classical computing and algorithms and how they will affect multiple industries, technically and economically. I also work methods to check the answers these tools give us. These public projects include the papers, experiments, and data behind the findings. I welcome feedback, collaboration, or inquires.
 
+## [Surf motion from a moving drone](https://github.com/D33Ai/D33Ai/tree/main/research/surf-motion)
+
+How much of a surfer’s apparent speed comes from the drone following the ride? This single-ride methods paper explains the Roboflow tracking workflow, camera and perspective corrections, wave motion, projected joint angles and estimated deck loading. It compares 243 model settings and identifies which measurements still need independent sensor validation.
+
+[Read the methods paper](https://github.com/D33Ai/D33Ai/tree/main/research/surf-motion) · [PDF](https://github.com/D33Ai/D33Ai/blob/main/research/surf-motion/Surf-Motion-Methods.pdf)
+
 ## [Earnings Lens | Enterprise Equity Research](https://github.com/D33Ai/earnings-lens)
 
 I built an end-to-end equity research platform that combines earnings-call transcription, evidence-linked AI analysis, fundamental evaluation, and deterministic stock valuation. Bounded analyst and reviewer agents interpret the call; a versioned fixed-point financial engine calculates DCF values, scenarios, and sensitivity from explicit inputs.
