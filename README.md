@@ -10,11 +10,11 @@ An AI analyst and reviewer cite passages from earnings calls. A separate valuati
 
 [Failure tests](https://github.com/D33Ai/earnings-lens/blob/4d67f28b42b7b3962b9625a65852dd0a92cd367c/tests/execution.test.mjs#L192-L217) · [Execution service](https://github.com/D33Ai/earnings-lens/blob/main/src/application/execution-service.ts) · [Design decision](https://github.com/D33Ai/earnings-lens/blob/main/docs/adr/003-durable-execution-without-automatic-retry.md) · [CI](https://github.com/D33Ai/earnings-lens/actions/workflows/ci.yml)
 
-## [Lease evidence retrieval](https://github.com/D33Ai/D33Ai/tree/main/examples/lease-retrieval) · Python and SQLite
+## [Lease evidence retrieval](https://github.com/D33Ai/lease-evidence-retrieval) · Python and SQLite
 
 A negotiation note says 4%. The lease says 3%. Which document should the reader see? This offline example tests how permissions, amendments and search order affect the evidence returned to a reader. It includes fictional leases, a comparison across six shortlist sizes and a paraphrase the search misses.
 
-[SQL and ranking](https://github.com/D33Ai/D33Ai/blob/main/examples/lease-retrieval/retrieval.py) · [Run the comparison](https://github.com/D33Ai/D33Ai/tree/main/examples/lease-retrieval) · [Access tests](https://github.com/D33Ai/D33Ai/blob/main/examples/lease-retrieval/test_retrieval.py)
+[SQL and ranking](https://github.com/D33Ai/lease-evidence-retrieval/blob/main/retrieval.py) · [Run the comparison](https://github.com/D33Ai/lease-evidence-retrieval) · [Access tests](https://github.com/D33Ai/lease-evidence-retrieval/blob/main/test_retrieval.py)
 
 ## [Triangulating a Neural Forecast](https://github.com/D33Ai/Triangulating-a-Neural-Forecast) · Python
 
