@@ -2,6 +2,12 @@
 
 I studied economics at UCLA and worked in investment strategy before moving into applied AI. Today I build tools with the teams who use them. In finance, I want an analyst to be able to trace a number back to its inputs. In forecasting, I want to know when a simpler model wins.
 
+## [Gemini Deal Review](https://github.com/D33Ai/gemini-deal-review) · Google Cloud and Python
+
+A loan can miss its covenant by $1 even when both ratios on screen read 1.25×. This synthetic loan review app uses Gemini on Vertex AI to select evidence, checks each quote against signed terms and calculates coverage in Python. The offline demo runs without cloud credentials.
+
+[Analyst view](https://github.com/D33Ai/gemini-deal-review/blob/main/docs/alder-1280.png) · [Gemini adapter](https://github.com/D33Ai/gemini-deal-review/blob/main/deal_review/vertex.py) · [Terraform and IAM](https://github.com/D33Ai/gemini-deal-review/tree/main/infra) · [Automated evaluations](https://github.com/D33Ai/gemini-deal-review/tree/main/evals)
+
 ## [Earnings Lens](https://github.com/D33Ai/earnings-lens) · TypeScript
 
 An AI analyst and reviewer cite passages from earnings calls. A separate valuation engine calculates discounted cash flow from explicit assumptions. An analyst can change those assumptions and replay the calculation.
