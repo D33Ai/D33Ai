@@ -1,40 +1,29 @@
-# Kellar A. Moore | Applied AI Research
-University of California, Los Angeles; BA Economics
+# Kellar A. Moore
 
-I build AI tools with clients that create real ROI and differentiations. I build high fidelity 3d simulations to train world models on, study artificial surfing waves with 3D CFD tool. I study deep neural networks, transformers and ReLU. I research hybrid quantum and classical computing and algorithms and how they will affect multiple industries, technically and economically. I also work methods to check the answers these tools give us. These public projects include the papers, experiments, and data behind the findings. I welcome feedback, collaboration, or inquires.
+I studied economics at UCLA and worked in investment strategy before moving into applied AI. Today I build tools with the teams who use them. In finance, I want an analyst to be able to trace a number back to its inputs. In forecasting, I want to know when a simpler model wins.
 
-## [Surf motion from a moving drone](https://github.com/D33Ai/D33Ai/tree/main/research/surf-motion)
+## [Earnings Lens](https://github.com/D33Ai/earnings-lens) · TypeScript
 
-How much of a surfer’s apparent speed comes from the drone following the ride? This single-ride methods paper explains the Roboflow tracking workflow, camera and perspective corrections, wave motion, projected joint angles and estimated deck loading. It compares 243 model settings and identifies which measurements still need independent sensor validation.
+An AI analyst and reviewer cite passages from earnings calls. A separate valuation engine calculates discounted cash flow from explicit assumptions. An analyst can change those assumptions and replay the calculation.
 
-[Read the methods paper](https://github.com/D33Ai/D33Ai/tree/main/research/surf-motion) · [PDF](https://github.com/D33Ai/D33Ai/blob/main/research/surf-motion/Surf-Motion-Methods.pdf)
+**What if a paid model call succeeds and the database acknowledgment gets lost?** Two tests simulate failures on opposite sides of the database commit. One recovers the stored result without a second call. The other reports an unknown outcome and leaves the retry decision to the operator.
 
-## [Earnings Lens | Enterprise Equity Research](https://github.com/D33Ai/earnings-lens)
+[Failure tests](https://github.com/D33Ai/earnings-lens/blob/4d67f28b42b7b3962b9625a65852dd0a92cd367c/tests/execution.test.mjs#L192-L217) · [Execution service](https://github.com/D33Ai/earnings-lens/blob/main/src/application/execution-service.ts) · [Design decision](https://github.com/D33Ai/earnings-lens/blob/main/docs/adr/003-durable-execution-without-automatic-retry.md) · [CI](https://github.com/D33Ai/earnings-lens/actions/workflows/ci.yml)
 
-I built an end-to-end equity research platform that combines earnings-call transcription, evidence-linked AI analysis, fundamental evaluation, and deterministic stock valuation. Bounded analyst and reviewer agents interpret the call; a versioned fixed-point financial engine calculates DCF values, scenarios, and sensitivity from explicit inputs.
+## [Lease evidence retrieval](https://github.com/D33Ai/D33Ai/tree/main/examples/lease-retrieval) · Python and SQLite
 
-The enterprise architecture implements **workspace isolation and role-based access, independent research approval, immutable snapshots with audit records, and durable AI execution with idempotency and result recovery**. An author cannot approve their own research, and approval is tied to the exact saved content. AI interpretations cannot silently change valuation assumptions.
+A negotiation note says 4%. The lease says 3%. Which document should the reader see? This offline example tests how permissions, amendments and search order affect the evidence returned to a reader. It includes fictional leases, a comparison across six shortlist sizes and a paraphrase the search misses.
 
-**117 automated tests** exercise financial calculations, tenant isolation, approval conflicts, provider failures, duplicate requests, and architectural boundaries. The repository includes a complete synthetic company example, historical SEC-backed NVIDIA fundamentals, threat modeling, operational guidance, and automated build/security workflows. Live provider integrations require server-side configuration.
+[SQL and ranking](https://github.com/D33Ai/D33Ai/blob/main/examples/lease-retrieval/retrieval.py) · [Run the comparison](https://github.com/D33Ai/D33Ai/tree/main/examples/lease-retrieval) · [Access tests](https://github.com/D33Ai/D33Ai/blob/main/examples/lease-retrieval/test_retrieval.py)
 
-[Source and demo](https://github.com/D33Ai/earnings-lens) · [Architecture](https://github.com/D33Ai/earnings-lens/blob/main/docs/ARCHITECTURE.md) · [Methodology](https://github.com/D33Ai/earnings-lens/blob/main/docs/METHODOLOGY.md) · [Validation](https://github.com/D33Ai/earnings-lens/blob/main/docs/VALIDATION.md)
+## [Triangulating a Neural Forecast](https://github.com/D33Ai/Triangulating-a-Neural-Forecast) · Python
 
-## [Triangulating a Neural Forecast](https://github.com/D33Ai/Triangulating-a-Neural-Forecast)
+In a simulated tracking experiment, rerouting sensor inputs reduced mean squared error by **78.2% when the sensors swapped reliable axes**. With normal wiring, the same approach increased error by **3.2%**. Both comparisons use the same two frozen models and a baseline that reweights their predictions.
 
-**Rerouting sensor inputs reduced mean squared forecast error by 78.2% when the sensors exchanged reliable axes.** In a simulated puck-tracking task, we gave two methods the same three observations and the same frozen neural networks. Across 6,144 episodes with sustained reversal, rerouting the inputs scored 0.1543 cells² versus 0.7066 for reweighting the predictions. When the wiring changed independently on each episode, carrying recent observations forward made routing less accurate.
+[Experiment](https://github.com/D33Ai/Triangulating-a-Neural-Forecast/blob/main/adaptive_fusion/run_experiment.py) · [Per-stream data](https://github.com/D33Ai/Triangulating-a-Neural-Forecast/blob/main/adaptive_fusion/results/fresh_stream_scores.csv) · [Predictions committed before the delay experiment](https://github.com/D33Ai/Triangulating-a-Neural-Forecast/commit/0e4286c7d313150d2f7b932b9238109fc82b08c7) · [Results](https://github.com/D33Ai/Triangulating-a-Neural-Forecast/tree/main/adaptive_fusion/sensor_delay)
 
-The study also asks how a network arrived at a forecast. Across nine networks, three calibrated geometric measurements explained 76.8–93.4% of the variation in held-out predictions. In one network, two paths to the same input change credited different frames most in 57 of 254 comparable cases.
+## More research
 
-Kellar A. Moore (author), Troy Hamner (contributor), and ChatGPT (research assistant). Preprint revised December 3, 2026.
-
-[Paper (PDF)](https://github.com/D33Ai/Triangulating-a-Neural-Forecast/blob/main/paper/Triangulating_a_Neural_Forecast.pdf) · [Code and replication guide](https://github.com/D33Ai/Triangulating-a-Neural-Forecast/tree/main/adaptive_fusion) · [Per-stream results (CSV)](https://github.com/D33Ai/Triangulating-a-Neural-Forecast/blob/main/adaptive_fusion/results/fresh_stream_scores.csv) · [Limitations](https://github.com/D33Ai/Triangulating-a-Neural-Forecast/blob/main/REVIEW_NOTES.md)
-
-## [SIAARS | Hybrid Quantum-Classical Solver Routing](https://github.com/D33Ai/QSP-Benchmark-Research)
-
-SIAARS examines the structure of an optimization problem, selects a solver, and returns evidence for checking its answer. In *Hidden Parity Beyond the Fano Family*, Troy Hamner and I studied whether a hidden parity rule could determine if a list of integers splits into two equal sums. The revised router matched the general-purpose solver Z3 on **all 183 test inputs** and reduced handoffs to that solver from **57 to 7**.
-
-[Read the paper (PDF)](https://github.com/D33Ai/QSP-Benchmark-Research/blob/main/research/siaars_rank_deficiency/paper/paper.pdf) · [Solver code](https://github.com/D33Ai/QSP-Benchmark-Research/blob/main/research/siaars_rank_deficiency/experiment/solver.py) · [Validation results](https://github.com/D33Ai/QSP-Benchmark-Research/blob/main/research/siaars_rank_deficiency/validation_2026_12_01/README.md)
-
-In a separate benchmark on the same classical CPU, the newer solver verified the global optimum on **12 of 12** cases, up from 8 of 12. Across the eight cases both versions solved correctly, the geometric mean speedup was **59.25×**.
-
-[Benchmark scorecard](https://github.com/D33Ai/QSP-Benchmark-Research/blob/main/benchmarks/scorecard.md) · [Raw timings (JSON)](https://github.com/D33Ai/QSP-Benchmark-Research/blob/main/benchmarks/raw_results.json)
+- [Surf motion from a moving drone](https://github.com/D33Ai/D33Ai/tree/main/research/surf-motion) · On one ride, all 243 model settings agreed on the direction of a speed change. Only 78 picked the same half-second interval for the largest gain. [Visual replay and limitations](https://github.com/D33Ai/surf-xray-mirror)
+- [Solver routing and optimization](https://github.com/D33Ai/QSP-Benchmark-Research) · [CPU benchmark](https://github.com/D33Ai/QSP-Benchmark-Research/blob/main/benchmarks/scorecard.md) and [validation results](https://github.com/D33Ai/QSP-Benchmark-Research/blob/main/research/siaars_rank_deficiency/validation_2026_12_01/README.md)
+- [Wave simulations](https://github.com/D33Ai/surf-waves-breaking) · [Opposing wave collision](https://github.com/D33Ai/wave-collision-fluid-study) · [Interactive guide to AI papers](https://github.com/D33Ai/modern-ai-papers-in-3d-a-visual-guide)
